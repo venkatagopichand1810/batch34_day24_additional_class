@@ -1,25 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import Child from "./component/Child"
+import Logout from "./component/Logout"
 
 function App() {
+
+  function handleMessagefromChild(message) {
+    alert(message)
+
+  }
+
+  // function handleLogout() {
+  //   alert("user logged out")
+  // }
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    <>
+
+      <Child sendData = {handleMessagefromChild}/>
+
+      {/* <Logout onLogout = {handleLogout} /> */}
+    
+    </>
+  )
+
 }
 
-export default App;
+export default App
+
+
+// when i wanted to send the data from child to parent, we have to send function  as a prop

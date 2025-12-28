@@ -1,0 +1,27 @@
+folder strucutre of react
+javascript way of writing in react
+how to create muliple components 
+we have understood about jsx and its rules 
+diff ways of applying styles 
+
+
+prop:
+If wanted to pass the data from the parent component to the children component nothing props
+
+
+props -> dynamic things, we can avoid boilerplate code
+
+
+TV -> 
+panasonic 
+samsung 
+LG 
+sony 
+etc
+
+
+prop drilling -> passing the data from the parent component to the deeply nested child component, even it is not neccessary to pass
+
+we are going 
+
+use context api, react 31
